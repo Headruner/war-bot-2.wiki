@@ -8,8 +8,8 @@ structures and structures firing, lists your closest characters and can set an o
 
 | Page | What it covers |
 | --- | --- |
-| [Requirements](01-Requirements.md) | SRS v0.3 + additions to 0.8.0 and the members-only tabs: decisions, use cases, EARS requirements with status and test traceability |
-| [ Architecture (C4)](02-Architecture-C4.md) | C1 context, C2 containers, C3 components, C4 code, deployment, sequences, data model |
-| [Run on Windows](07-Run-on-Windows.md) | Step-by-step: Docker Desktop, image load, .env, start, checks, troubleshooting, accounts, Wars, Structures, Alerts |
+| [Requirements](01-Requirements) | SRS v0.3 + additions to 0.8.0 and the members-only tabs: decisions, use cases, EARS requirements with status and test traceability |
+| [ Architecture (C4)](Architecture) | C1 context, C2 containers, C3 components, C4 code, deployment, sequences, data model |
+| [Run on Windows](Run-on-Windows) | Step-by-step: Docker Desktop, image load, .env, start, checks, troubleshooting, accounts, Wars, Structures, Alerts |
 
 ![Ranking view](../screenshots/ranking-desktop.png)
